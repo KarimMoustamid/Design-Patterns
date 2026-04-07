@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Patterns", "Patterns", "{A1B3DA4F-7E4D-9C63-7271-7C9E534D4ACE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Singleton", "Singleton", "{02275E1B-2E03-F988-E506-29711B6D4CA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SingletonDemo", "Patterns\Singleton\SingletonDemo.csproj", "{1F9C556E-67E6-B3F0-7C38-9E0FFFA7EA69}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F9C556E-67E6-B3F0-7C38-9E0FFFA7EA69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F9C556E-67E6-B3F0-7C38-9E0FFFA7EA69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F9C556E-67E6-B3F0-7C38-9E0FFFA7EA69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F9C556E-67E6-B3F0-7C38-9E0FFFA7EA69}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{02275E1B-2E03-F988-E506-29711B6D4CA7} = {A1B3DA4F-7E4D-9C63-7271-7C9E534D4ACE}
+		{1F9C556E-67E6-B3F0-7C38-9E0FFFA7EA69} = {02275E1B-2E03-F988-E506-29711B6D4CA7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC00B17D-6E22-490C-8644-1B71B92584DF}
+	EndGlobalSection
+EndGlobal

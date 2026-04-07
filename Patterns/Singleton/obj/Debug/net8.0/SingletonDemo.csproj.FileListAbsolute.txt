@@ -1,0 +1,14 @@
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/bin/Debug/net8.0/SingletonDemo
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/bin/Debug/net8.0/SingletonDemo.deps.json
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/bin/Debug/net8.0/SingletonDemo.runtimeconfig.json
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/bin/Debug/net8.0/SingletonDemo.dll
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/bin/Debug/net8.0/SingletonDemo.pdb
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/SingletonDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/SingletonDemo.AssemblyInfoInputs.cache
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/SingletonDemo.AssemblyInfo.cs
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/SingletonDemo.csproj.CoreCompileInputs.cache
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/SingletonDemo.dll
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/refint/SingletonDemo.dll
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/SingletonDemo.pdb
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/SingletonDemo.genruntimeconfig.cache
+/home/karim/Desktop/Code/Practice/Patterns/Singleton/obj/Debug/net8.0/ref/SingletonDemo.dll
